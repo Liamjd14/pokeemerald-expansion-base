@@ -346,7 +346,7 @@ enum __attribute__((packed)) Ability
 
 // custom
 
-    ABILITY_PSYCHIC_FORCE = 320,
+    ABILITY_PSYCHIC_FORCE = 321,
     ABILITIES_COUNT_GENC, 
 
     ABILITIES_COUNT = ABILITIES_COUNT_GENC,
