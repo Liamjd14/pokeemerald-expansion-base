@@ -2557,11 +2557,17 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Halves damage from contact."),
     },
 
+    [ABILITY_SPECIAL_ORDER] =
+    {
+        .name = _("Special Order"),
+        .description = COMPOUND_STRING("Unimplemented."),
+    },
+
     [ABILITY_PSYCHIC_FORCE] =
     {
         .name = _("Psychic Force"),
         .description = COMPOUND_STRING("Powers up Psyhic Abilities."),
         .aiRating = 6,
     },
-
+    
 };
