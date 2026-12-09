@@ -1795,3 +1795,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/FishingShackRoute1/scripts.inc"
 
 	.include "data/maps/DesertOasis/scripts.inc"
+
+	.include "data/maps/EmberwatchPlains/scripts.inc"
+
+	.include "data/maps/Emberwatch/scripts.inc"

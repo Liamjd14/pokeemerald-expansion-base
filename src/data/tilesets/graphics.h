@@ -3155,3 +3155,22 @@ const u16 gTilesetPalettes_Coralhaven[][16] =
 };
 
 const u32 gTilesetTiles_Coralhaven[] = INCBIN_U32("data/tilesets/secondary/coralhaven/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_Emberwatch[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/emberwatch/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_Emberwatch[] = INCBIN_U32("data/tilesets/secondary/emberwatch/tiles.4bpp.lz");

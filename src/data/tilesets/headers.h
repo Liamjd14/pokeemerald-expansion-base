@@ -1977,3 +1977,14 @@ const struct Tileset gTileset_Coralhaven =
     .metatileAttributes = gMetatileAttributes_Coralhaven,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Emberwatch =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Emberwatch,
+    .palettes = gTilesetPalettes_Emberwatch,
+    .metatiles = gMetatiles_Emberwatch,
+    .metatileAttributes = gMetatileAttributes_Emberwatch,
+    .callback = NULL,
+};

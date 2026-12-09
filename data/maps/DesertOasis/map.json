@@ -17,6 +17,16 @@
       "map": "MAP_ROUTE6DESOLATE_FALTS",
       "offset": 0,
       "direction": "right"
+    },
+    {
+      "map": "MAP_EMBERWATCH",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_EMBERWATCH_PLAINS",
+      "offset": -32,
+      "direction": "down"
     }
   ],
   "object_events": [],

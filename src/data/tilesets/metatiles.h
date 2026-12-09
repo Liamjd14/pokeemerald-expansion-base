@@ -417,3 +417,6 @@ const u16 gMetatileAttributes_OceanviewMaycastle[] = INCBIN_U16("data/tilesets/s
 
 const u16 gMetatiles_Coralhaven[] = INCBIN_U16("data/tilesets/secondary/coralhaven/metatiles.bin");
 const u16 gMetatileAttributes_Coralhaven[] = INCBIN_U16("data/tilesets/secondary/coralhaven/metatile_attributes.bin");
+
+const u16 gMetatiles_Emberwatch[] = INCBIN_U16("data/tilesets/secondary/emberwatch/metatiles.bin");
+const u16 gMetatileAttributes_Emberwatch[] = INCBIN_U16("data/tilesets/secondary/emberwatch/metatile_attributes.bin");
